@@ -1,0 +1,29 @@
+{
+  "name": "project1",
+  "version": "0.0.1",
+  "description": "An SAP Fiori application.",
+  "keywords": [
+    "ui5",
+    "openui5",
+    "sapui5"
+  ],
+  "main": "webapp/index.html",
+  "dependencies": {
+    "@sap-ux/ui5-middleware-fe-mockserver": "^2.4.10",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@sap/ux-ui5-tooling": "1",
+    "@ui5/cli": "^4.0.16"
+  },
+  "scripts": {
+    "start": "ui5 serve",
+    "test-draft": "node test-draft.js",
+    "deploy-config": "npx -p @sap/ux-ui5-tooling fiori add deploy-config cf"
+  },
+  "ui5": {
+		"dependencies": [
+			"@sap-ux/ui5-middleware-fe-mockserver"
+		]
+	}
+}

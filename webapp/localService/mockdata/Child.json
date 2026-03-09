@@ -1,0 +1,90 @@
+[
+  {
+    "ID": "f6a7b8c9-d0e1-9f0a-3b4c-5d6e7f8a9b0c",
+    "parent_ID": "a1b2c3d4-e5f6-4a5b-8c9d-0e1f2a3b4c5d",
+    "name": "Child 1-1",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  },
+  {
+    "ID": "a7b8c9d0-e1f2-0a1b-4c5d-6e7f8a9b0c1d",
+    "parent_ID": "a1b2c3d4-e5f6-4a5b-8c9d-0e1f2a3b4c5d",
+    "name": "Child 1-2",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  },
+  {
+    "ID": "b8c9d0e1-f2a3-1b2c-5d6e-7f8a9b0c1d2e",
+    "parent_ID": "a1b2c3d4-e5f6-4a5b-8c9d-0e1f2a3b4c5d",
+    "name": "Child 1-3",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  },
+  {
+    "ID": "c9d0e1f2-a3b4-2c3d-6e7f-8a9b0c1d2e3f",
+    "parent_ID": "b2c3d4e5-f6a7-5b6c-9d0e-1f2a3b4c5d6e",
+    "name": "Child 2-1",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  },
+  {
+    "ID": "d0e1f2a3-b4c5-3d4e-7f8a-9b0c1d2e3f4a",
+    "parent_ID": "b2c3d4e5-f6a7-5b6c-9d0e-1f2a3b4c5d6e",
+    "name": "Child 2-2",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  },
+  {
+    "ID": "e1f2a3b4-c5d6-4e5f-8a9b-0c1d2e3f4a5b",
+    "parent_ID": "c3d4e5f6-a7b8-6c7d-0e1f-2a3b4c5d6e7f",
+    "name": "Child 3-1",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  },
+  {
+    "ID": "f2a3b4c5-d6e7-5f6a-9b0c-1d2e3f4a5b6c",
+    "parent_ID": "c3d4e5f6-a7b8-6c7d-0e1f-2a3b4c5d6e7f",
+    "name": "Child 3-2",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  },
+  {
+    "ID": "a3b4c5d6-e7f8-6a7b-0c1d-2e3f4a5b6c7d",
+    "parent_ID": "c3d4e5f6-a7b8-6c7d-0e1f-2a3b4c5d6e7f",
+    "name": "Child 3-3",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  },
+  {
+    "ID": "b4c5d6e7-f8a9-7b8c-1d2e-3f4a5b6c7d8e",
+    "parent_ID": "c3d4e5f6-a7b8-6c7d-0e1f-2a3b4c5d6e7f",
+    "name": "Child 3-4",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  },
+  {
+    "ID": "c5d6e7f8-a9b0-8c9d-2e3f-4a5b6c7d8e9f",
+    "parent_ID": "d4e5f6a7-b8c9-7d8e-1f2a-3b4c5d6e7f8a",
+    "name": "Child 4-1",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  },
+  {
+    "ID": "d6e7f8a9-b0c1-9d0e-3f4a-5b6c7d8e9f0a",
+    "parent_ID": "d4e5f6a7-b8c9-7d8e-1f2a-3b4c5d6e7f8a",
+    "name": "Child 4-2",
+    "IsActiveEntity": true,
+    "HasActiveEntity": false,
+    "HasDraftEntity": false
+  }
+]
